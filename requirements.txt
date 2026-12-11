@@ -1,0 +1,36 @@
+# Dépendances directes du projet (testées sous Python 3.12.10, Windows 11).
+# Installation à l'identique, dépendances indirectes comprises :
+# voir requirements-lock.txt.
+
+# Données et calcul
+numpy==2.5.4
+pandas==3.1.1
+
+# Statistiques descriptives et lecture du fond de carte
+pyshp==3.1.7
+scipy==1.18.1
+
+# Modélisation
+catboost==1.2.10
+lightgbm==4.7.0
+scikit-learn==1.9.1
+statsmodels==0.15.0
+xgboost==3.4.1
+
+# Réglage des hyperparamètres
+optuna==5.1.0
+
+# Interprétabilité
+shap==0.54.1
+
+# Visualisation et tableau de bord
+matplotlib==3.11.2
+seaborn==0.13.2
+streamlit==1.67.0
+
+# Export des tableaux des notebooks (src/exporter_resultats.py)
+beautifulsoup4==4.15.0
+
+# Notebooks
+ipykernel==7.4.0
+jupyter==1.1.1

@@ -1,0 +1,27 @@
+# Données (jamais versionnées : brutes et préparées)
+data/
+
+# Sorties générées par le code (régénérées par les commandes du README)
+models/*
+!models/hyperparametres_frequence.json
+!models/hyperparametres_fraude.json
+reports/
+catboost_info/
+**/catboost_info/
+
+# Rapport et documents de travail (hors code)
+rapport/
+
+# Environnement virtuel
+.venv/
+
+# Caches Python et Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Fichiers système et éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

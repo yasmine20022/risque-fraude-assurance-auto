@@ -1,0 +1,96 @@
+{
+  "lightgbm_principale": {
+    "params": {
+      "poids_positif": 1.1075670829433104,
+      "learning_rate": 0.005914820407636638,
+      "num_leaves": 17,
+      "min_child_samples": 6,
+      "subsample": 0.7873600996833855,
+      "colsample_bytree": 0.40556866248610335,
+      "reg_lambda": 4.438426384147019
+    },
+    "n_arbres": 168,
+    "ap_reglage": 0.1486430655552368,
+    "iterations_par_pli": [
+      44,
+      11,
+      277,
+      397,
+      112
+    ],
+    "meilleur_essai": 39,
+    "essais_complets": 16,
+    "essais_elagues": 24,
+    "duree_reglage_min": 1.5
+  },
+  "catboost_principale": {
+    "params": {
+      "poids_positif": 2.6708207731672338,
+      "learning_rate": 0.22922493750457953,
+      "depth": 4,
+      "l2_leaf_reg": 5.8606224637041695,
+      "random_strength": 3.8331895524635042,
+      "bagging_temperature": 0.4111393476238163
+    },
+    "n_arbres": 62,
+    "ap_reglage": 0.15501226245232766,
+    "iterations_par_pli": [
+      14,
+      166,
+      23,
+      46,
+      60
+    ],
+    "meilleur_essai": 16,
+    "essais_complets": 18,
+    "essais_elagues": 22,
+    "duree_reglage_min": 17.9
+  },
+  "lightgbm_secondaire": {
+    "params": {
+      "poids_positif": 2.3315145464355522,
+      "learning_rate": 0.008707453592475621,
+      "num_leaves": 11,
+      "min_child_samples": 14,
+      "subsample": 0.8433861030115016,
+      "colsample_bytree": 0.8300176281996434,
+      "reg_lambda": 0.07188830700155269
+    },
+    "n_arbres": 51,
+    "ap_reglage": 0.2201434383859886,
+    "iterations_par_pli": [
+      19,
+      34,
+      6,
+      99,
+      99
+    ],
+    "meilleur_essai": 33,
+    "essais_complets": 28,
+    "essais_elagues": 12,
+    "duree_reglage_min": 1.5
+  },
+  "catboost_secondaire": {
+    "params": {
+      "poids_positif": 1.6080903560331021,
+      "learning_rate": 0.07054551667360162,
+      "depth": 7,
+      "l2_leaf_reg": 12.80518954050687,
+      "random_strength": 0.28033969146825133,
+      "bagging_temperature": 0.7796267758320825
+    },
+    "n_arbres": 151,
+    "ap_reglage": 0.22405461608217653,
+    "iterations_par_pli": [
+      7,
+      234,
+      256,
+      143,
+      117
+    ],
+    "meilleur_essai": 31,
+    "essais_complets": 20,
+    "essais_elagues": 20,
+    "duree_reglage_min": 26.5
+  }
+}

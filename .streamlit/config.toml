@@ -1,0 +1,71 @@
+# Thème de l'application (étape O4) : « salle de contrôle actuarielle ».
+# Polices hébergées avec l'application (app/static/fonts, licence OFL).
+
+[server]
+enableStaticServing = true
+headless = true
+
+[client]
+toolbarMode = "viewer"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#1F5FAD"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F5F8"
+textColor = "#1D2433"
+linkColor = "#1F5FAD"
+borderColor = "#E3E8EF"
+baseRadius = "small"
+font = "SourceSans3"
+headingFont = "Barlow Semi Condensed"
+headingFontWeights = [700, 600, 600, 600, 600, 600]
+chartCategoricalColors = ["#1F5FAD", "#C2600A", "#5B6B82", "#2E7D4F", "#2F6FC0"]
+
+[theme.sidebar]
+backgroundColor = "#F3F5F8"
+
+[[theme.fontFaces]]
+family = "SourceSans3"
+url = "app/static/fonts/source-sans-3-400.woff2"
+weight = "400"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "SourceSans3"
+url = "app/static/fonts/source-sans-3-400-italic.woff2"
+weight = "400"
+style = "italic"
+
+[[theme.fontFaces]]
+family = "SourceSans3"
+url = "app/static/fonts/source-sans-3-600.woff2"
+weight = "600"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "SourceSans3"
+url = "app/static/fonts/source-sans-3-700.woff2"
+weight = "700"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Barlow Semi Condensed"
+url = "app/static/fonts/barlow-semi-condensed-500.woff2"
+weight = "500"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Barlow Semi Condensed"
+url = "app/static/fonts/barlow-semi-condensed-600.woff2"
+weight = "600"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Barlow Semi Condensed"
+url = "app/static/fonts/barlow-semi-condensed-700.woff2"
+weight = "700"
+style = "normal"
